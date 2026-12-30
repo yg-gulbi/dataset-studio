@@ -6,6 +6,10 @@
 
 세그멘테이션 의사라벨(Pseudo-label) 다중 모델 추론, 인터랙티브 폴리곤·BBox 정밀 편집, 20px 극소 노이즈 원천 차단을 단일 워크플로우로 통합한 로컬 데이터셋 구축 스튜디오입니다.
 
+<a href="docs/images/polygon-edit.gif"><img src="docs/images/polygon-edit.gif" width="900" alt="Dataset Studio에서 자전거도로 경계의 꼭짓점을 옮기고 선형 점자블록을 폴리곤으로 그려 저장하는 화면"></a>
+
+<sub>수동 편집 시연 · <a href="static/benchmark_20/sample_14_186_186_barrier_free_DC02.jpg">벤치마크 14번</a>의 일부를 확대해 자전거도로 경계를 고치고 선형 점자블록을 추가합니다.</sub>
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#quick-start)
 [![Flask](https://img.shields.io/badge/Backend-Flask-000000?logo=flask&logoColor=white)](#how-it-works)
 [![Ultralytics YOLO](https://img.shields.io/badge/AI-Ultralytics_YOLO-00FFFF)](#capabilities)
